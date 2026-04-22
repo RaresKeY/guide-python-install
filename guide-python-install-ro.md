@@ -48,7 +48,7 @@ Terminalul este o caseta text in care scrii comenzi. Scripturile Python ruleaza 
 
 1. Deschide terminalul in VS Code:
    - **View > Terminal**
-   - Scurtatura: `` Ctrl + ` `` pe Windows/Linux, `` Control + ` `` pe macOS
+   - Scurtatura: apasa `Ctrl` + tasta backtick pe Windows/Linux sau `Control` + tasta backtick pe macOS
 
 2. Afiseaza folderul curent:
 

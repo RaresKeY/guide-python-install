@@ -48,7 +48,7 @@ The terminal is a text box where you type commands. Python scripts run relative 
 
 1. Open the terminal inside VS Code:
    - **View > Terminal**
-   - Shortcut: `` Ctrl + ` `` on Windows/Linux, `` Control + ` `` on macOS
+   - Shortcut: press `Ctrl` + the backtick key on Windows/Linux, or `Control` + the backtick key on macOS
 
 2. Show the current folder:
 
