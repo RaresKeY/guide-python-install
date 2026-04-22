@@ -1,15 +1,15 @@
-# Python, VS Code si consola: ghid rapid de predare
+# Python, VS Code și consolă: ghid rapid de predare
 
-## 1. Instaleaza si verifica Python
+## 1. Instalează și verifică Python
 
-Scop: Python trebuie sa functioneze din terminal/consola, nu doar dintr-o pictograma de aplicatie.
+Scop: Python trebuie să funcționeze din terminal/consolă, nu doar dintr-o pictogramă de aplicație.
 
 1. Deschide un terminal:
    - Windows: deschide **PowerShell** sau **Command Prompt**.
    - macOS: deschide **Terminal**.
    - Linux: deschide **Terminal**.
 
-2. Verifica daca Python este deja instalat:
+2. Verifică dacă Python este deja instalat:
 
    **Windows**
    ```powershell
@@ -24,40 +24,40 @@ Scop: Python trebuie sa functioneze din terminal/consola, nu doar dintr-o pictog
 
 3. Rezultat bun: vezi ceva de forma `Python 3.x.x`.
 
-4. Daca Python nu este gasit:
-   - Windows/macOS: instaleaza-l de la https://www.python.org/downloads/
-   - Windows: in timpul instalarii, bifeaza **Add python.exe to PATH** daca apare.
-   - Linux: instaleaza Python 3 folosind managerul de software/pachete al distributiei tale.
+4. Dacă Python nu este găsit:
+   - Windows/macOS: instalează-l de la https://www.python.org/downloads/
+   - Windows: în timpul instalării, bifează **Add python.exe to PATH** dacă apare.
+   - Linux: instalează Python 3 folosind managerul de software/pachete al distribuției tale.
 
-5. Redeschide terminalul si verifica din nou versiunea.
+5. Redeschide terminalul și verifică din nou versiunea.
 
-## 2. Instaleaza VS Code si extensia Python
+## 2. Instalează VS Code și extensia Python
 
-1. Instaleaza VS Code de la https://code.visualstudio.com/download
+1. Instalează VS Code de la https://code.visualstudio.com/download
 2. Deschide VS Code.
 3. Mergi la **Extensions**.
-4. Cauta **Python**.
-5. Instaleaza extensia **Python** de la **Microsoft**.
-6. Important: deschide un **folder/proiect**, nu doar un singur fisier `.py`.
-   - Foloseste **File > Open Folder...**
-   - Un folder de proiect este locul unde stau impreuna fisierele scriptului.
+4. Caută **Python**.
+5. Instalează extensia **Python** de la **Microsoft**.
+6. Important: deschide un **folder/proiect**, nu doar un singur fișier `.py`.
+   - Folosește **File > Open Folder...**
+   - Un folder de proiect este locul unde stau împreună fișierele scriptului.
 
-## 3. Baze pentru consola/terminal
+## 3. Baze pentru consolă/terminal
 
-Terminalul este o caseta text in care scrii comenzi. Scripturile Python ruleaza relativ la folderul in care terminalul se afla in acel moment.
+Terminalul este o casetă text în care scrii comenzi. Scripturile Python rulează relativ la folderul în care terminalul se află în acel moment.
 
-1. Deschide terminalul in VS Code:
+1. Deschide terminalul în VS Code:
    - **View > Terminal**
-   - Scurtatura: apasa `Ctrl` + tasta backtick pe Windows/Linux sau `Control` + tasta backtick pe macOS
+   - Scurtătură: apasă `Ctrl` + tasta backtick pe Windows/Linux sau `Control` + tasta backtick pe macOS
 
-2. Afiseaza folderul curent:
+2. Afișează folderul curent:
 
    **Windows/macOS/Linux**
    ```bash
    pwd
    ```
 
-3. Listeaza fisierele din folderul curent:
+3. Listează fișierele din folderul curent:
 
    **Windows**
    ```powershell
@@ -69,7 +69,7 @@ Terminalul este o caseta text in care scrii comenzi. Scripturile Python ruleaza 
    ls
    ```
 
-4. Intra intr-un folder:
+4. Intră într-un folder:
 
    ```bash
    cd folder-name
@@ -81,29 +81,29 @@ Terminalul este o caseta text in care scrii comenzi. Scripturile Python ruleaza 
    cd ..
    ```
 
-6. Regula importanta: daca terminalul este in folderul gresit, Python poate sa nu gaseasca scriptul.
+6. Regula importantă: dacă terminalul este în folderul greșit, Python poate să nu găsească scriptul.
 
-## 4. Sarcina de baza pentru proiect
+## 4. Sarcină de bază pentru proiect
 
-Scop: creeaza si ruleaza un script Python real.
+Scop: creează și rulează un script Python real.
 
-1. Creeaza un folder numit:
+1. Creează un folder numit:
 
    ```text
    python-console-demo
    ```
 
-2. Deschide acel folder in VS Code:
+2. Deschide acel folder în VS Code:
    - **File > Open Folder...**
-   - Selecteaza `python-console-demo`
+   - Selectează `python-console-demo`
 
-3. In VS Code, creeaza un fisier nou numit:
+3. În VS Code, creează un fișier nou numit:
 
    ```text
    hello.py
    ```
 
-4. Pune acest cod in `hello.py`:
+4. Pune acest cod în `hello.py`:
 
    ```python
    import sys
@@ -115,27 +115,27 @@ Scop: creeaza si ruleaza un script Python real.
    print("Current folder:", Path.cwd())
    ```
 
-5. Salveaza fisierul.
+5. Salvează fișierul.
 
-## 5. Ruleaza scriptul in VS Code
+## 5. Rulează scriptul în VS Code
 
-1. Asigura-te ca folderul `python-console-demo` este deschis in VS Code.
+1. Asigură-te că folderul `python-console-demo` este deschis în VS Code.
 2. Deschide `hello.py`.
-3. Apasa butonul **Run Python File** din dreapta sus a editorului.
-4. Rezultat asteptat: output-ul apare in terminal si include:
+3. Apasă butonul **Run Python File** din dreapta sus a editorului.
+4. Rezultat așteptat: output-ul apare în terminal și include:
 
    ```text
    Hello from Python
    ```
 
-5. Verifica si ca output-ul arata:
+5. Verifică și că output-ul arată:
    - ce executabil Python este folosit
-   - unde se afla `hello.py`
+   - unde se află `hello.py`
    - care este folderul curent
 
-## 6. Ruleaza scriptul din consola
+## 6. Rulează scriptul din consolă
 
-Inainte de rulare, confirma ca terminalul este in folderul corect.
+Înainte de rulare, confirmă că terminalul este în folderul corect.
 
 **Windows**
 ```powershell
@@ -151,57 +151,57 @@ ls
 python3 hello.py
 ```
 
-Checklist inainte de rulare:
-- `dir` sau `ls` trebuie sa arate `hello.py`.
-- Daca `hello.py` nu apare, esti in folderul gresit.
-- Foloseste `pwd` ca sa vezi unde se afla terminalul acum.
+Checklist înainte de rulare:
+- `dir` sau `ls` trebuie să arate `hello.py`.
+- Dacă `hello.py` nu apare, ești în folderul greșit.
+- Folosește `pwd` ca să vezi unde se află terminalul acum.
 
-Rezultat asteptat:
+Rezultat așteptat:
 
 ```text
 Hello from Python
 ```
 
-## 7. Greseli frecvente
+## 7. Greșeli frecvente
 
-- Python a fost instalat pe Windows, dar nu a fost adaugat in `PATH`.
-- Rulezi `py hello.py` sau `python3 hello.py` din folderul gresit.
-- Deschizi doar `hello.py` in VS Code in loc sa deschizi tot folderul `python-console-demo`.
-- Numele fisierului este accidental `hello.py.txt`.
-- Folosesti `python` cand sistemul asteapta `python3`.
+- Python a fost instalat pe Windows, dar nu a fost adăugat în `PATH`.
+- Rulezi `py hello.py` sau `python3 hello.py` din folderul greșit.
+- Deschizi doar `hello.py` în VS Code în loc să deschizi tot folderul `python-console-demo`.
+- Numele fișierului este accidental `hello.py.txt`.
+- Folosești `python` când sistemul așteaptă `python3`.
 - Ai instalat VS Code, dar nu ai instalat extensia Python de la Microsoft.
 
-## 8. Checklist de predare inapoi
+## 8. Checklist de predare înapoi
 
-- [ ] Python este instalat si versiunea a fost verificata.
+- [ ] Python este instalat și versiunea a fost verificată.
 - [ ] VS Code este instalat.
-- [ ] Extensia Python este instalata in VS Code.
+- [ ] Extensia Python este instalată în VS Code.
 - [ ] Folderul `python-console-demo` a fost creat.
-- [ ] Folderul este deschis in VS Code.
+- [ ] Folderul este deschis în VS Code.
 - [ ] `hello.py` a fost creat.
-- [ ] Scriptul ruleaza din VS Code.
-- [ ] Terminalul este deschis in VS Code.
-- [ ] Membrul poate arata folderul curent.
-- [ ] Membrul poate lista fisierele si gasi `hello.py`.
-- [ ] Scriptul ruleaza din consola.
-- [ ] Membrul poate explica unde se afla fisierul scriptului.
+- [ ] Scriptul rulează din VS Code.
+- [ ] Terminalul este deschis în VS Code.
+- [ ] Membrul poate arăta folderul curent.
+- [ ] Membrul poate lista fișierele și găsi `hello.py`.
+- [ ] Scriptul rulează din consolă.
+- [ ] Membrul poate explica unde se află fișierul scriptului.
 
-## Linkuri de referinta folosite
+## Linkuri de referință folosite
 
 Tutoriale Corey Schafer:
 - Canalul YouTube Corey Schafer: https://www.youtube.com/@coreyms
-- Playlist Corey Schafer pentru incepatori Python: https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU
+- Playlist Corey Schafer pentru începători Python: https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU
 - Python Tutorial for Beginners 1: Install and Setup for Mac and Windows: https://www.youtube.com/watch?v=YYXdXT2l-Gg
 - Visual Studio Code pe Windows pentru Python: https://www.youtube.com/watch?v=-nh9rCzPJ20
 - Visual Studio Code pe macOS pentru Python: https://www.youtube.com/watch?v=06I63_p-2A4
 
-Documentatie oficiala:
+Documentație oficială:
 - Python downloads: https://www.python.org/downloads/
 - Python pe Windows: https://docs.python.org/3/using/windows.html
 - Python pe macOS: https://docs.python.org/3/using/mac.html
 - Python pe Unix/Linux: https://docs.python.org/3/using/unix.html
 - VS Code download: https://code.visualstudio.com/download
-- Python in VS Code: https://code.visualstudio.com/docs/languages/python
+- Python în VS Code: https://code.visualstudio.com/docs/languages/python
 - VS Code Python quick start: https://code.visualstudio.com/docs/python/python-quick-start
 - VS Code integrated terminal: https://code.visualstudio.com/docs/terminal/getting-started
 - Extensia Microsoft Python pentru VS Code: https://marketplace.visualstudio.com/items?itemName=ms-python.python
